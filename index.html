@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JT - Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>JT</h1>
+            </div>
+            <nav class="navigation">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>For You</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-user"></i>
+                    <span>Profile</span>
+                </a>
+            </nav>
+            <button class="login-btn">Log in</button>
+            <div class="footer-links">
+                <a href="https://jerktok.me/privacy-policy/" class="footer-link" target="_blank">Privacy & Cookies policy</a>
+                <a href="https://jerktok.me/terms-of-service/" class="footer-link" target="_blank">Terms of service</a>
+                <a href="https://jerktok.me/refund-policy/" class="footer-link" target="_blank">Refund policy</a>
+                <a href="#" class="footer-link contact-link" id="contactBtn">Contact</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-placeholder vpn-content">
+                <div class="vpn-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h2>VPN detected</h2>
+                <p>We've detected that you're using a VPN or proxy. Please disable it to continue using our service.</p>
+                <div class="vpn-buttons">
+                    <button class="vpn-primary-btn" id="vpnDisabledBtn">I disabled VPN</button>
+                    <button class="vpn-secondary-btn" id="vpnContactBtn">Contact support</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Contact Information Modal -->
+    <div class="modal-overlay" id="contactModal">
+        <div class="modal">
+            <div class="modal-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <h3 class="modal-title">Contact information</h3>
+            <p class="modal-description">
+                If you have any questions, concerns, or inquiries related to JerkTok, please don't hesitate to reach out to us.
+            </p>
+            <div class="contact-details">
+                <div class="contact-section">
+                    <h4>Operating Entity:</h4>
+                    <p>XCream Marketing Services LTD</p>
+                    <p>Ellados 9, Office 100</p>
+                    <p>8020, Paphos, Cyprus</p>
+                </div>
+                <div class="contact-section">
+                    <h4>General Inquiries:</h4>
+                    <p>info@jerktok.me</p>
+                </div>
+            </div>
+            <button class="modal-close-btn" id="closeModal">Close</button>
+        </div>
+    </div>
+
+    <!-- VPN Detection Modal -->
+    <div class="modal-overlay" id="vpnModal">
+        <div class="modal vpn-modal">
+            <div class="vpn-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h3 class="modal-title">VPN detected</h3>
+            <p class="modal-description">
+                We've detected that you're using a VPN or proxy. Please disable it to continue using our service.
+            </p>
+            <div class="vpn-buttons">
+                <button class="vpn-primary-btn" id="vpnDisabledBtn">I disabled VPN</button>
+                <button class="vpn-secondary-btn" id="vpnContactBtn">Contact support</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
